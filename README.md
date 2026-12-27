@@ -1,16 +1,13 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm novmn3770
 
-<!--
-**novmn3770/novmn3770** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Working on novmn3770 projects and keeping notes in the open.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-readme-stats.vercel.app/api?username=novmn3770&show_icons=true&hide_title=true&theme=radical" height="150" />
+
+<img src="https://streak-stats.demolab.com?user=novmn3770&theme=radical&hide_border=true" height="150" />
+
